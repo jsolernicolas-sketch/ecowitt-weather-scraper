@@ -1,9 +1,9 @@
 {
-  "temperatura": "16.1°C",
-  "humedad": "39%",
-  "viento": "10.4 km/h",
-  "presion": "1023.3 hPa",
-  "gust": "18.4 km/h",
+  "temperatura": "12.5°C",
+  "humedad": "59%",
+  "viento": "6.1 km/h",
+  "presion": "1022.3 hPa",
+  "gust": "12.2 km/h",
   "rainRate": null,
-  "timestamp": "2026-12-11T10:53:39.131Z"
+  "timestamp": "2026-12-12T03:59:11.628Z"
 }
